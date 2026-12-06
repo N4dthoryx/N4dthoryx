@@ -1,6 +1,6 @@
 WIP
 
-${\textsf{\color{#99315f} best view on pc;; light mode}}$
+${\textsf{\color{#99315f} best view on pc}}$
 <br> 
 <br>
 <br>
