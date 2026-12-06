@@ -18,4 +18,8 @@ ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
 <p align="center">
 <img src="Untitled design (2)-Photoroom (1).png" width="500" align="left">
-<summary>$\color{#8f1450}{\textsf{ㅤBYIㅤ}}$</summary>
+<summary> $\color{#8f1450}{\textsf{ㅤ𓏲 ๋࣭ ࣪ BYI ﹕ㅤ}}$ </summary>
+${\textsf{\color{#99315f} જ⁀➴ I have ADHD and OCD and i'm trying to cope with my mental health 𓇢𓆸}}$
+${\textsf{\color{#99315f} ♫ I tend to go afk a lot so pls w2i me if you can ｡𖦹°‧}}$
+${\textsf{\color{#99315f} ˖᯽ ݁˖ I have a lot of school and irl stuff so i might ignore you • pls understand}}$
+
