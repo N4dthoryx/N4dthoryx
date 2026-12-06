@@ -11,3 +11,5 @@ ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
 ${\textsf{\color{#99315f} I'm 6teen. bday is 10.10.10}}$
 ${\textsf{\color{#99315f} c*h is always enc if i don't put dni!}}$
 ${\textsf{\color{#99315f} I'm really talkative and friendly so don't be shy}}$
+  </a>
+</p>
