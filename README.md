@@ -17,21 +17,22 @@ ${\textsf{\color{#472234}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶
 <p align="center">  
 ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
+<p align="center">  
+${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
+
 <p align="center">
-<img src="Untitled design (2)-Photoroom (1).png" width="500" align="left">
+<img src="Untitled design (2)-Photoroom (1).png" width="300" align="left">
 
 <tr>
 <td>
   <details>
- $\color{#8f1450}{\textsf{ ༘⋆ BYI ੭﹕﹒}}$ </summary>
+    <summary>°* $\color{#8f1450}{\textsf{BYI/BYF}}$ ୨: .</summary>
 
-  $\color{#99315f}{\textsf{I have ADHD and OCD and i'm trying my best to cope with my mental health}}$
-    <br>
-  $\color{#99315f}{\textsf{I tend to go afk a lot so pls w2i me if you can}}$ 
-    <br>
-  $\color{#99315f}{\textsf{I have a lot of school and irl stuff so i might ignore you • pls understand}}$
+    $\color{#8f1450}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$<br>
+    $\color{#8f1450}{\textsf{I tend to be afk a lot, so pls w2i if i miss your message}}$<br>
+    $\color{#8f1450}{\textsf{I am quite busy with my irl life so i might ignore you}}$<br>
+    $\color{#8f1450}{\textsf{I can be clingy and a bit immature for my age}}$<br>
+    $\color{#8f1450}{\textsf{I might joke abt sensitive topics, pls tell me if i made you uncomfortable}}$
   </details>
 </td>
 </tr>
-
-
