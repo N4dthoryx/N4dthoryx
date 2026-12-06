@@ -26,13 +26,13 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <tr>
 <td>
   <details>
-    <summary>°* $\color{#8f1450}{\textsf{BYI/BYF}}$ ୨: .</summary>
+    <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI/BYF ୨ : . }}$ </summary>
 
-    $\color{#8f1450}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$<br>
-    $\color{#8f1450}{\textsf{I tend to be afk a lot, so pls w2i if i miss your message}}$<br>
-    $\color{#8f1450}{\textsf{I am quite busy with my irl life so i might ignore you}}$<br>
-    $\color{#8f1450}{\textsf{I can be clingy and a bit immature for my age}}$<br>
-    $\color{#8f1450}{\textsf{I might joke abt sensitive topics, pls tell me if i made you uncomfortable}}$
+  $\color{#8f1450}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$<br>
+  $\color{#8f1450}{\textsf{I tend to be afk a lot, so pls w2i if i miss your message}}$<br>
+  $\color{#8f1450}{\textsf{I am quite busy with my irl life so i might ignore you}}$<br>
+  $\color{#8f1450}{\textsf{I can be clingy and a bit immature for my age}}$<br>
+  $\color{#8f1450}{\textsf{I might joke abt sensitive topics, pls tell me if i made you uncomfortable}}$
   </details>
 </td>
 </tr>
