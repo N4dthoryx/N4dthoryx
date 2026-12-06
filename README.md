@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-<img src="Untitled design (1)-Photoroom.png" width=600 height=600> <p align="right">
+<img src="Untitled design (1)-Photoroom.png" width=600 height=600>
+  
 ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
 
 ${\textsf{\color{#99315f} I'm 6teen. bday is 10.10.10}}$
