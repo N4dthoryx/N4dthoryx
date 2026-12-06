@@ -23,13 +23,13 @@ ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 <tr>
 <td>
   <details>
-    <summary> $\color{#8f1450}{\textsf{ ༘⋆ BYI ੭﹕﹒}}$ </summary>
+ $\color{#8f1450}{\textsf{ ༘⋆ BYI ੭﹕﹒}}$ </summary>
 
-    $\color{#99315f}{\textsf{I have ADHD and OCD and i'm trying my best to cope with my mental health}}$
+  $\color{#99315f}{\textsf{I have ADHD and OCD and i'm trying my best to cope with my mental health}}$
     <br>
-    $\color{#99315f}{\textsf{I tend to go afk a lot so pls w2i me if you can}}$ 
+  $\color{#99315f}{\textsf{I tend to go afk a lot so pls w2i me if you can}}$ 
     <br>
-    $\color{#99315f}{\textsf{I have a lot of school and irl stuff so i might ignore you • pls understand}}$
+  $\color{#99315f}{\textsf{I have a lot of school and irl stuff so i might ignore you • pls understand}}$
   </details>
 </td>
 </tr>
