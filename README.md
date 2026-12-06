@@ -20,22 +20,18 @@ ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 <p align="center">
 <img src="Untitled design (2)-Photoroom (1).png" width="500" align="left">
 
-
 <tr>
 <td>
   <details>
-<summary>$\color{	#8f1450}{\textsf{ㅤ♡ྀི ₊ BYI ੭}}$
-<br>  
-- $\color{#99315f}{\textsf{ㅤજ⁀➴ I have ADHD and OCD and i'm trying my best to cope with my mental health 𓇢𓆸ㅤ}}$
-<br>
-<br>
-- $\color{#99315f}{\textsf{ ♫ I tend to go afk a lot so pls w2i me if you can ｡𖦹°‧}}$
-<br>
-- $\color{#99315f}{\textsf{  ˖᯽ ݁˖ I have a lot of school and irl stuff so i might ignore you • pls understand}}$
-</details>
+    <summary>♡ৎ $\color{#8f1450}{\textsf{+ BYI}}$ ୨</summary>
+
+    - ᰔᩚ $\color{#99315f}{\textsf{I have ADHD and OCD and i'm trying my best to cope with my mental health}}$ ˎˊ˗
+    <br>
+    - ♬ $\color{#99315f}{\textsf{I tend to go afk a lot so pls w2i me if you can}}$ ｡𖦹°‧
+    <br>
+    - ‧₊˚ $\color{#99315f}{\textsf{I have a lot of school and irl stuff so i might ignore you • pls understand}}$
+  </details>
 </td>
 </tr>
-<tr>
-<td>
 
 
