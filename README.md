@@ -16,4 +16,6 @@ ${\textsf{\color{#472234}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶
 <p align="center">  
 ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
-
+<p align="center">
+<img src="Untitled design (2)-Photoroom (1).png" width="500" align="left">
+<summary>$\color{#8f1450}{\textsf{ㅤBYIㅤ}}$</summary>
