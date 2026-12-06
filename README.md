@@ -24,7 +24,7 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 ${\textsf{\color{#380820} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$
 
 <p align="center">
-<img src="Untitled design (4)-Photoroom.png" width="450" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="350" align="left">
 
 <tr>
 <td>
