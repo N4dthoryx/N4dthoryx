@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img width="650" height="650" src="(https://x.com/i/status/2113619241068831038)">
+  <img width="650" height="650" src="https://x.com/i/status/2113619241068831038">
 </p>
 
 
