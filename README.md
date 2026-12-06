@@ -21,7 +21,7 @@ ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
 <p align="center">
-<img src="Untitled design (2)-Photoroom (1).png" width="300" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="400" align="left">
 
 <tr>
 <td>
