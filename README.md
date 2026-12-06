@@ -19,6 +19,32 @@ ${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
 <p align="center">
 <img src="Untitled design (2)-Photoroom (1).png" width="500" align="left">
+
+   <details>
+  <summary>𝗔𝗯𝗼𝘂𝘁 𝗺𝗲
+  <br>
+  <img src="assets/jermapixel.png" alt="a" /></summary>
+  <br>
+-My name is Leighton :D I'm 18 years old, soon to be 19 on January 27th.
+   <br>
+   <br>
+   -I am American (I don't really want to be 😭)
+   <br>
+   <br>
+-I love seals, specifically harp seals. They are my favorite thing on planet earth
+   <br>
+   <br>
+   -My dream is to work in the medical field. I plan to go into Phlebotomy or Pharmacy :D
+   <br>
+   <br>
+   -I'm generally friendly unless you decide to make drama out of nothing. I have more important things to deal with in my life.
+   <br>
+   <br>
+   -I like to draw, make bracelets, play games, edit, collect website graphics, and decorate my room :D
+   <br>
+   <br>
+   -I have horrible eyesight
+</details>
 <tr>
 <td>
   <details>
