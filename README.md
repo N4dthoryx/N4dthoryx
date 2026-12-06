@@ -5,8 +5,7 @@
 </p>
 
 <p align="left">
-<img src="Untitled design (1)-Photoroom.png" width=600 height=600>
-<p align="right">
+<img src="Untitled design (1)-Photoroom.png" width=600 height=600> <p align="right">
 ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
    </a>
 </p>
