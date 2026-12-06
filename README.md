@@ -5,9 +5,6 @@
 </p>
 
 
-<p align="center">
-${\textsf{\color{#715b4e} ᴀꜱ ʟᴏɴɢ ᴀꜱ ᴛʜᴇ ᴄɪᴛʏ ʟᴀɴᴅꜱᴄᴀᴘᴇ ɪꜱ ᴛʜᴇʀᴇ,}}$ ${\textsf{\color{#7c5840} ɪ'ᴍ ᴀʟᴡᴀʏꜱ ɢᴏɴɴᴀ ʜᴀᴠᴇ ᴀ ʀᴇᴍɪɴᴅᴇʀ ᴏꜰ ʏᴏᴜ.}}$ 
-
 
 <p align="center">
  <a href="https://n4dthoryxhihi.atabook.org/"><img alt="Static Badge" src="https://img.shields.io/badge/Atabook-%20g?style=flat-square&color=%23914e31">
@@ -15,8 +12,7 @@ ${\textsf{\color{#715b4e} ᴀꜱ ʟᴏɴɢ ᴀꜱ ᴛʜᴇ ᴄɪᴛʏ ʟᴀɴᴅ
 
 
 <p align="center">
-  <img width="650" height="650" src="Your_paragraph_text-removebg-preview (2).png">
+  <img width="650" height="650" src="(https://x.com/i/status/2113619241068831038)">
 </p>
 
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=4000&pause=950&color=6D6051&center=true&vCenter=true&width=435&lines=%CA%9C%E1%B4%87'%CA%9F%CA%9F+%CA%99%E1%B4%87+%EA%9C%B0%C9%AA%C9%B4%E1%B4%87+%E1%B4%A1%C9%AA%E1%B4%9B%CA%9C%E1%B4%8F%E1%B4%9C%E1%B4%9B+%E1%B4%8D%E1%B4%87" alt="Typing SVG" /></a>
+
