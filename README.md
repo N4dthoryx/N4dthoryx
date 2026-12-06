@@ -22,9 +22,12 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
 <p align="center">  
 ${\textsf{\color{#380820} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$
-
+<br>
+<br>
+<br>
 <p align="center">
-<img src="Untitled design (4)-Photoroom.png" width="400" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="450" align="left">
+
 
 <tr>
 <td>
@@ -32,7 +35,6 @@ ${\textsf{\color{#380820} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
     <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI: . }}$ </summary>
 
   $\color{#472234}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$
-  <br>
   <br>
   $\color{#472234}{\textsf{English is also not my 1st language, i might not use my grammar well}}$
   </details>
