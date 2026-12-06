@@ -5,14 +5,6 @@
 </p>
 
 
-
-<p align="center">
- <a href="https://n4dthoryxhihi.atabook.org/"><img alt="Static Badge" src="https://img.shields.io/badge/Atabook-%20g?style=flat-square&color=%23914e31">
-
-
-
-<p align="center">
-  <img width="650" height="650" src="https://x.com/i/status/2113619241068831038">
-</p>
+rmk
 
 
