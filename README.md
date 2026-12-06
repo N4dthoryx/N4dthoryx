@@ -6,7 +6,7 @@ WIP
 </p>
 
 <p align="center">
-<img src="Untitled design (1)-Photoroom.png" width="700" height="700">
+<img src="<a href="https://imgsharehub.com/a1b2c3" target="_blank"><img src="https://imgsharehub.com/i/a1b2c3.webp" alt="Image hosted on ImgShareHub" /></a>" width="700" height="700">
 
 <p align="center">  
 ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
