@@ -31,8 +31,8 @@ ${\textsf{\color{#380820} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
   <details>
     <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI: . }}$ </summary>
 
-  $\color{#8f1450}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$<br>
-  $\color{#8f1450}{\textsf{English is also not my 1st language, i might not use my grammar well}}$<br>
+  $\color{#472234}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$<br>
+  $\color{#472234}{\textsf{English is also not my 1st language, i might not use my grammar well}}$<br>
   </details>
 </td>
 </tr>
