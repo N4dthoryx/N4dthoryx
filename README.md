@@ -1,4 +1,9 @@
 WIP
+
+${\textsf{\color{#99315f} best view on pc;; light mode}}$
+<br> 
+<br>
+<br>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314jju74pnp5ipodukx2uipciahq&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
@@ -27,7 +32,7 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <br>
 <br>
 <p align="center">
-<img src="Untitled design (4)-Photoroom.png" width="500" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="450" align="left">
 
 
 <tr>
