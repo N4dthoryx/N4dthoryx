@@ -11,10 +11,9 @@
 ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
 
 <p align="center">  
-${\textsf{\color{#472234}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and i'm vnese btw (˶ˆ꒳ˆ˵)}}$
+${\textsf{\color{#472234}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶ˆ꒳ˆ˵)}}$
 
 <p align="center">  
-${\textsf{\color{#99315f} ｡‧˚ʚ c*h is always enc if i don't put dni! ɞ˚‧｡⋆}}$
+${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
-<p align="center">  
-${\textsf{\color{#472234} 𑣲⋆ I'm kinda shy, so pls int 1st if you can }}$
+
