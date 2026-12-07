@@ -42,7 +42,8 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
   $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
-  $\color{#472234}{\textsf{( :‹English is also not my 1st language }}$
+  <br>
+  $\color{#472234}{\textsf{( :‹English is also not my 1st language, my grammar can be bad }}$
   </details>
 </td>
 </tr>
@@ -58,8 +59,8 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
   $\color{#472234}{\textsf{I'm busy with my irl life so might ignore you (╥ - ╥) }}$
  <br>
+  <br>
   $\color{#472234}{\textsf{I can be immature and joke about sensitive topics }}$
-   <br>
   <br>
   $\color{#472234}{\textsf{pls tell me if i ever made you uncomfortable}}$
    <br>
