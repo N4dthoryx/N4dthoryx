@@ -43,7 +43,7 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
   <br>
-  $\color{#472234}{\textsf{( :‹English is also not my 1st language, my grammar can be bad }}$
+  $\color{#472234}{\textsf{:‹English is also not my 1st language, my grammar can be bad }}$
   </details>
 </td>
 </tr>
