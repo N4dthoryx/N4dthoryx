@@ -32,7 +32,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 <br>
 <br>
 <p align="center">
-<img src="Untitled design (4)-Photoroom.png" width="400" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="500" align="left">
 
 
 <tr>
@@ -48,7 +48,6 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 </td>
 </tr>
 
-<br>
 <br>
 
 <tr>
