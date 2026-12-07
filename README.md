@@ -43,7 +43,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
   <br>
-  $\color{#472234}{\textsf{:‹English is also not my 1st language, my grammar can be bad }}$
+  $\color{#82274c}{\textsf{:‹English is also not my 1st language, my grammar can be bad }}$
   </details>
 </td>
 </tr>
@@ -59,12 +59,12 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   $\color{#472234}{\textsf{I'm busy with my irl life so might ignore you (╥ - ╥) }}$
  <br>
   <br>
-  $\color{#472234}{\textsf{I can be immature and joke about sensitive topics }}$
+  $\color#{6e3b50}{\textsf{I can be immature and joke about sensitive topics }}$
   <br>
   $\color{#472234}{\textsf{pls tell me if i ever made you uncomfortable}}$
    <br>
   <br>
-  $\color{#472234}{\textsf{feel free 2 vent, pls take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
+  $\color{#6e3b50}{\textsf{feel free 2 vent, pls take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
   </details>
 </td>
 </tr>
