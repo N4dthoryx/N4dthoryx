@@ -17,10 +17,10 @@ ${\textsf{\color{#99315f} best view on pc}}$
 ${\textsf{\color{#99315f} Haii! you can call me Ryx or Thory}}$
 
 <p align="center">  
-${\textsf{\color{#472234}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶ˆ꒳ˆ˵)}}$
+${\textsf{\color{#45202f}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶ˆ꒳ˆ˵)}}$
 
 <p align="center">  
-${\textsf{\color{#99315f} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
+${\textsf{\color{#5e0b2d} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
 <p align="center">  
 ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
@@ -59,12 +59,12 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   $\color{#472234}{\textsf{I'm busy with my irl life so might ignore you (╥ - ╥) }}$
  <br>
   <br>
-  $\color{#6e3b50}{\textsf{I'm a bit immature and i sometimes joke abt sensitive topics}}$
+  $\color{#82274c}{\textsf{I'm a bit immature and i sometimes joke abt sensitive topics}}$
   <br>
   $\color{#472234}{\textsf{Tell me if i ever made you uncomfortable}}$
    <br>
   <br>
-  $\color{#6e3b50}{\textsf{Feel free 2 vent, pls take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
+  $\color{#82274c}{\textsf{Feel free 2 vent, pls take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
   </details>
 </td>
 </tr>
