@@ -40,12 +40,16 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   <details>
     <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI: . }}$ </summary>
 
-  $\color{#472234}{\textsf{I have ADHD and anxiety, also not an extrovert }}$
+  $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
-  $\color{#472234}{\textsf{(੭ ˊ^ˋ)੭ English is also not my 1st language }}$
+  $\color{#472234}{\textsf{( :‹English is also not my 1st language }}$
   </details>
 </td>
 </tr>
+
+<br>
+<br>
+<br>
 
 <tr>
 <td>
@@ -53,12 +57,14 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
     <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYF: . }}$ </summary>
 
   $\color{#472234}{\textsf{I'm busy with my irl life so might ignore you (╥ - ╥) }}$
-  <br>
+ <br>
   $\color{#472234}{\textsf{I can be immature and joke about sensitive topics }}$
+   <br>
   <br>
   $\color{#472234}{\textsf{pls tell me if i ever made you uncomfortable}}$
+   <br>
   <br>
-  $\color{#472234}{\textsf{feel free 2 vent, take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
+  $\color{#472234}{\textsf{feel free 2 vent, pls take care of yourself (♡ˊ͈ ꒳ ˋ͈)}}$
   </details>
 </td>
 </tr>
