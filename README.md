@@ -40,10 +40,9 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   <details>
     <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI: . }}$ </summary>
 
-  $\color{#472234}{\textsf{I have ADHD and i'm trying my best to cope with my mental health}}$
+  $\color{#472234}{\textsf{I have ADHD and anxiety, also not an extrovert }}$
   <br>
-  <br>
-  $\color{#472234}{\textsf{English is also not my 1st language, i might not use my grammar well}}$
+  $\color{#472234}{\textsf{English is also not my 1st language }}$
   </details>
 </td>
 </tr>
