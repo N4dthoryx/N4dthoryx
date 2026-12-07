@@ -38,7 +38,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 <tr>
 <td>
   <details>
-    <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI: . }}$ </summary>
+    <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYI  : . }}$ </summary>
 
   $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
@@ -53,7 +53,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 <tr>
 <td>
   <details>
-    <summary> $\color{#8f1450}{\textsf{° ⋆⭒˚.⋆ BYF: . }}$ </summary>
+    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚.⋆ BYF  : . }}$ </summary>
 
   $\color{#472234}{\textsf{I'm busy with my irl life so might ignore you (╥ - ╥) }}$
  <br>
