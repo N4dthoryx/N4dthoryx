@@ -28,7 +28,7 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <p align="center">  
 <br>
 <br>
-<br> 
+${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$  
 <br>
 <br>
 <p align="center">
@@ -48,7 +48,6 @@ ${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 </td>
 </tr>
 
-<br>
 <br>
 <br>
 
