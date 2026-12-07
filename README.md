@@ -23,7 +23,7 @@ ${\textsf{\color{#45202f}₊˚⊹♡ I'm 6teen. bday is 10.10.10 and a Vnese (˶
 ${\textsf{\color{#5e0b2d} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 
 <p align="center">  
-${\textsf{\color{#472234} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
+${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
 <p align="center">  
 <br>
