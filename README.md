@@ -32,7 +32,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 <br>
 <br>
 <p align="center">
-<img src="Untitled design (4)-Photoroom.png" width="460" align="left">
+<img src="Untitled design (4)-Photoroom.png" width="440" align="left">
 
 
 <tr>
@@ -43,7 +43,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   $\color{#472234}{\textsf{I have ADHD and anxiety, also an introvert }}$
   <br>
   <br>
-  $\color{#82274c}{\textsf{:‹English is also not my 1st language, my grammar can be bad }}$
+  $\color{#82274c}{\textsf{:‹  English is also not my 1st language, my grammar can be bad }}$
   </details>
 </td>
 </tr>
