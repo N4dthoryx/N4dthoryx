@@ -67,18 +67,14 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   </details>
 </td>
 </tr>
-
- $\color{#82274c}{\textsf{I'm mostly s.afk or offt doing smth}}$
-  <br>
-$\color{#472234}{\textsf{if you wanna talk 2 me; w2i or msg me on my social}}$
- <br>
 <br>
+<br>
+<br>
+
 
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 
-
-  $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$
   <tr>
 <td>
   <details>
