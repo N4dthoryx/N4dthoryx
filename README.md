@@ -70,15 +70,15 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 <br>
 <br>
 <br>
-
-
+<br>
+<br>
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 
   <tr>
 <td>
-  <details>
-    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary> align="left">
+  <details align="left">
+    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary> >
     
   $\color{#82274c}{\textsf{Iwec if -14/ +25}}$
   $\color{#82274c}{\textsf{Dni if -12}}$
