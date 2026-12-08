@@ -110,7 +110,7 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 <p align="center">
   ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$   
 
-  
+   <a href="https://x.com/n4dthoryx"><img alt="Static Badge" src="https://img.shields.io/badge/Twitter%2F%20X%20-%20c?style=for-the-badge&logoColor=%23656372&color=%23573442&link=https%3A%2F%2Fx.com%2Fn4dthoryx"> 
   <br> 
   <br>
   <p align="center">
