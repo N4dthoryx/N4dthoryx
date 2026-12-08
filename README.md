@@ -37,7 +37,6 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <img src="Untitled design (4)-Photoroom.png" width="440" align="left">
 
 
-<p align="right">
 <tr>
 <td>
   <details>
@@ -75,7 +74,7 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 </table>
 <p align="center">
 
-
+</table>
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 <br>
