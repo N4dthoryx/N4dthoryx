@@ -25,11 +25,12 @@ ${\textsf{\color{#5e0b2d} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 <p align="center">  
 ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
+<br>
+<br>
   
 <p align="center">
-<tr>
-<td>
-<br>
+${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$
+
 <br>
 <br>
 <p align="center">
@@ -69,11 +70,9 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 </tr>
 <br>
 <br>
-</table>
-<p align="center">
 
-</table>
-<p align="center">
+
+
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 <br>
   <br>
@@ -84,12 +83,11 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   <br>
   <br>
   <br>
-      <br>
-  <br>
-  <br>
-    
+<p align="center"> 
+${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$    
   <br>
   <tr>
+      <tr>
 <p align="left">
   <details>
     <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary> 
@@ -106,8 +104,12 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   <br>
   <br>
   $\color{#472234}{\textsf{I'm also uncomfortable w/ rping;  }}$
-    <br>
+   </details>
+</td>
+</tr>
+
   <br>
+  <br> 
   <br>
   <br>
   <br> 
