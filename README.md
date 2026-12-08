@@ -78,9 +78,6 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 <br>
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 <br>
-  <br>
-  <br>
-  <br>
  
   <br>
   <tr>
