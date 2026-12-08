@@ -111,6 +111,10 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
   ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$   
 
    <a href="https://x.com/n4dthoryx"><img alt="Static Badge" src="https://img.shields.io/badge/Twitter%2F%20X%20-%20c?style=for-the-badge&logoColor=%23656372&color=%23573442&link=https%3A%2F%2Fx.com%2Fn4dthoryx"> 
+    <a href="https://www.facebook.com/profile.php?id=61580973221420"><img alt="Static Badge" src="https://img.shields.io/badge/Facebook-%20c?style=for-the-badge&logoColor=%23656372&color=%238c244e">
+    <a href=" https://www.instagram.com/n4dthoryx/"><img alt="Static Badge" src="https://img.shields.io/badge/instagram-%20c?style=for-the-badge&logoColor=%23656372&color=%239e5774">
+
+   
   <br> 
   <br>
   <p align="center">
