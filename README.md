@@ -69,6 +69,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 </tr>
 
  $\color{#82274c}{\textsf{I'm mostly s.afk}}$
+  <br>
 $\color{#472234}{\textsf{if you wanna talk 2 me; w2i or msg me on my social}}$
  <br>
 <br>
@@ -83,11 +84,17 @@ $\color{#472234}{\textsf{if you wanna talk 2 me; w2i or msg me on my social}}$
   <details>
     <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary>
     
-  $\color{#82274c}{\textsf{Iwec if -14/ +25}$
-  $\color{#82274c}{\textsf{Dni if -12}$
+  $\color{#82274c}{\textsf{Iwec if -14/ +25}}$
+  $\color{#82274c}{\textsf{Dni if -12}}$
+  <br>
+  <br>
   $\color{#472234}{\textsf{basic dni }}$
+  <br>
   $\color{#82274c}{\textsf{dni boundary breakers; weirdos; Darkshippers, proshippers}}$
-  $\color{#82274c}{\textsf{Dni if you yumeship w/ a real person}$
-  $\color{#472234}{\textsf{I'm also uncomfortable w/ rp }}$
+  <br>
+  $\color{#82274c}{\textsf{Dni if you yumeship w/ a real person}}$
+  <br>
+  <br>
+  $\color{#472234}{\textsf{I'm also uncomfortable w/ rping;  }}$
 
  
