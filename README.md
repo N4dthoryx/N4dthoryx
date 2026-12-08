@@ -70,9 +70,12 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 </tr>
 <br>
 <br>
+<p align="center"> 
+${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$   
 
 
-
+<br>
+<br>
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 <br>
   <br>
@@ -83,8 +86,7 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
   <br>
   <br>
   <br>
-<p align="center"> 
-${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$    
+ 
   <br>
   <tr>
       <tr>
