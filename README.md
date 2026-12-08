@@ -67,6 +67,26 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   </details>
 </td>
 </tr>
+$\color{#5e0b2d}{\textsf{I am mostly s-afk so pls w2i }}$
+
+ <br>
+<br>
 
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
+
+
+  $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$
+  <tr>
+<td>
+  <details>
+    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary>
+    
+  $\color{#82274c}{\textsf{Iwec if -14/ +25}$
+  $\color{#82274c}{\textsf{Dni if -12}$
+  $\color{#472234}{\textsf{basic dni }}$
+  $\color{#82274c}{\textsf{dni boundary breakers; weirdos; Darkshippers, proshippers}}$
+  $\color{#82274c}{\textsf{Dni if you yumeship w/ a real person}$
+  $\color{#472234}{\textsf{I'm also uncomfortable w/ rp }}$
+
+ 
