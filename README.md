@@ -68,3 +68,5 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 </td>
 </tr>
 
+<p align="center">
+<img src="Untitled design (8)-Photoroom.png" width="450" align="right">
