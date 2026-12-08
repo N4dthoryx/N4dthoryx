@@ -67,7 +67,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   </details>
 </td>
 </tr>
-$\color{#5e0b2d}{\textsf{I am mostly s-afk so pls w2i }}$
+$\color{#5e0b2d}{\textsf{I am mostly s.afk so pls w2i}}$
 
  <br>
 <br>
