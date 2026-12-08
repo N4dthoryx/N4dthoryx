@@ -1,4 +1,4 @@
-WIP
+<img width="382" height="685" alt="image" src="https://github.com/user-attachments/assets/6fee45df-f9d7-455b-b6a9-03f683c4f422" />WIP
 
 ${\textsf{\color{#99315f} best view on pc}}$
 <br> 
@@ -109,13 +109,23 @@ ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
   
 <p align="center">
   ${\textsf{\color{#752140} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$   
-
+  
+<p align="center">
    <a href="https://x.com/n4dthoryx"><img alt="Static Badge" src="https://img.shields.io/badge/twitter-c?style=for-the-badge&logoColor=%2345262f&color=%235e1936">
+     <p align="center">
     <a href="https://www.facebook.com/profile.php?id=61580973221420"><img alt="Static Badge" src="https://img.shields.io/badge/facebook-c?style=for-the-badge&logoColor=%20%23b32460&color=%20%23b32460">
+      <p align="center">
     <a href=" https://www.instagram.com/n4dthoryx/"><img alt="Static Badge" src="https://img.shields.io/badge/instagram-%20c?style=for-the-badge&logoColor=%23656372&color=%239e5774">
+      <p align="center">
     <a href="https://www.tiktok.com/@n2d.thoryx"><img alt="Static Badge" src="https://img.shields.io/badge/tiktok-c?style=for-the-badge&logoColor=%2345262f&color=%2352333c">
+      <br>
+   <p align="center">
+<img alt="Static Badge" src="https://img.shields.io/badge/%40N4dthoryxhihi-btw?style=flat-square&logoColor=%20%23b32460&label=discord&labelColor=%238f395d&color=%23632e44">
+   <p align="center">
+   $\color{#472234}{\textsf{ most active on discord .ᐟ.ᐟ }}$ 
 
-   
+
+  
   <br> 
   <br>
   <p align="center">
