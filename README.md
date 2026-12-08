@@ -28,8 +28,6 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <p align="center">  
 <br>
 <br>
-${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$  
-<br>
 <br>
 <p align="center">
 <img src="Untitled design (4)-Photoroom.png" width="440" align="left">
@@ -68,14 +66,13 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
 </td>
 </tr>
 <br>
-
+<br>
+<p align="center">
 ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$  
 
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
 <br>
-  <br>
-  <br>
   <br>
   <br>
   <br>
