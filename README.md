@@ -78,7 +78,7 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   <tr>
 <td>
   <details>
-    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary>
+    <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary> align="left">
     
   $\color{#82274c}{\textsf{Iwec if -14/ +25}}$
   $\color{#82274c}{\textsf{Dni if -12}}$
