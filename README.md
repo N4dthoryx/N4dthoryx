@@ -36,7 +36,7 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <p align="center">
 <img src="Untitled design (4)-Photoroom.png" width="440" align="left">
 
-
+ <align="center" valign="middle">
 <tr>
 <td>
   <details>
