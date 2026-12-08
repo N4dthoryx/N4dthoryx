@@ -67,8 +67,9 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   </details>
 </td>
 </tr>
-$\color{#5e0b2d}{\textsf{I am mostly s.afk so pls w2i}}$
 
+ $\color{#82274c}{\textsf{I'm mostly s.afk}}$
+$\color{#472234}{\textsf{if you wanna talk 2 me; w2i or msg me on my social}}$
  <br>
 <br>
 
