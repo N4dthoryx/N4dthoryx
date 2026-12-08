@@ -68,7 +68,6 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 <br>
 <br>
 <p align="center">
-${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘}}$  
 
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
@@ -83,8 +82,8 @@ ${\textsf{\color{#99315f}⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘�
   <br>
   <br>
   <tr>
-<td>
-  <details align="left">
+<p align="left">
+  <details>
     <summary> $\color{#5e0b2d}{\textsf{° ⋆⭒˚Boundaries  : . }}$ </summary> 
     
   $\color{#82274c}{\textsf{Iwec if -14/ +25}}$
