@@ -98,5 +98,11 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
   <br>
   <br>
   $\color{#472234}{\textsf{I'm also uncomfortable w/ rping;  }}$
+    <br>
+  <br>
+  <br>
+  <br>
+  <br>
+<img src="Untitled design (9)-Photoroom.png" width="600" >
 
  
