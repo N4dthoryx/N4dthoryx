@@ -1,4 +1,4 @@
-<img width="382" height="685" alt="image" src="https://github.com/user-attachments/assets/6fee45df-f9d7-455b-b6a9-03f683c4f422" />WIP
+wiphihihi
 
 ${\textsf{\color{#99315f} best view on pc}}$
 <br> 
