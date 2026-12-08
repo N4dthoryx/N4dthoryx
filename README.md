@@ -25,12 +25,17 @@ ${\textsf{\color{#5e0b2d} ｡‧˚ʚ I'm sp361 ;; 3w6 ɞ˚‧｡⋆}}$
 <p align="center">  
 ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 
-<p align="center">  
+  
+<p align="center">
+<table>
+<tr>
+<td>
 <br>
 <br>
 <br>
 <p align="center">
 <img src="Untitled design (4)-Photoroom.png" width="440" align="left">
+
 
 
 <tr>
@@ -67,7 +72,9 @@ ${\textsf{\color{#694553} ༉‧₊˚. hvy Quakitus kin ⭑.ᐟ }}$
 </tr>
 <br>
 <br>
+</table>
 <p align="center">
+
 
 <p align="center">
 <img src="Untitled design (8)-Photoroom.png" width="450" align="right">
